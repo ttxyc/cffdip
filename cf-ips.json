@@ -1,30 +1,30 @@
 {
-  "timestamp": "2026-12-19T16:28:36.214Z",
+  "timestamp": "2026-12-19T20:50:56.149Z",
   "testUrl": "https://www.cloudflare.com/cdn-cgi/trace",
   "totalAvailable": 22,
   "fastestIps": [
     {
       "ip": "172.66.170.170",
-      "latency": 17,
+      "latency": 16,
       "success": true
     },
     {
       "ip": "104.26.0.1",
-      "latency": 18,
-      "success": true
-    },
-    {
-      "ip": "173.245.58.170",
-      "latency": 19,
+      "latency": 16,
       "success": true
     },
     {
       "ip": "190.93.245.85",
+      "latency": 17,
+      "success": true
+    },
+    {
+      "ip": "104.25.85.85",
       "latency": 19,
       "success": true
     },
     {
-      "ip": "198.41.213.84",
+      "ip": "173.245.58.170",
       "latency": 20,
       "success": true
     },
@@ -34,22 +34,22 @@
       "success": true
     },
     {
+      "ip": "198.41.213.84",
+      "latency": 22,
+      "success": true
+    },
+    {
       "ip": "104.18.170.170",
       "latency": 22,
       "success": true
     },
     {
-      "ip": "104.25.85.85",
-      "latency": 23,
+      "ip": "104.20.0.1",
+      "latency": 22,
       "success": true
     },
     {
-      "ip": "104.17.160.232",
-      "latency": 23,
-      "success": true
-    },
-    {
-      "ip": "104.17.109.223",
+      "ip": "104.17.220.48",
       "latency": 24,
       "success": true
     }
@@ -57,26 +57,26 @@
   "allIps": [
     {
       "ip": "172.66.170.170",
-      "latency": 17,
+      "latency": 16,
       "success": true
     },
     {
       "ip": "104.26.0.1",
-      "latency": 18,
-      "success": true
-    },
-    {
-      "ip": "173.245.58.170",
-      "latency": 19,
+      "latency": 16,
       "success": true
     },
     {
       "ip": "190.93.245.85",
+      "latency": 17,
+      "success": true
+    },
+    {
+      "ip": "104.25.85.85",
       "latency": 19,
       "success": true
     },
     {
-      "ip": "198.41.213.84",
+      "ip": "173.245.58.170",
       "latency": 20,
       "success": true
     },
@@ -86,37 +86,32 @@
       "success": true
     },
     {
+      "ip": "198.41.213.84",
+      "latency": 22,
+      "success": true
+    },
+    {
       "ip": "104.18.170.170",
       "latency": 22,
       "success": true
     },
     {
-      "ip": "104.25.85.85",
-      "latency": 23,
-      "success": true
-    },
-    {
-      "ip": "104.17.160.232",
-      "latency": 23,
-      "success": true
-    },
-    {
-      "ip": "104.17.109.223",
-      "latency": 24,
+      "ip": "104.20.0.1",
+      "latency": 22,
       "success": true
     },
     {
       "ip": "104.17.220.48",
-      "latency": 25,
-      "success": true
-    },
-    {
-      "ip": "198.41.209.134",
-      "latency": 25,
+      "latency": 24,
       "success": true
     },
     {
       "ip": "104.16.153.84",
+      "latency": 24,
+      "success": true
+    },
+    {
+      "ip": "104.17.109.223",
       "latency": 25,
       "success": true
     },
@@ -131,8 +126,8 @@
       "success": true
     },
     {
-      "ip": "104.20.0.1",
-      "latency": 26,
+      "ip": "198.41.209.134",
+      "latency": 27,
       "success": true
     },
     {
@@ -141,12 +136,17 @@
       "success": true
     },
     {
-      "ip": "172.67.128.1",
+      "ip": "104.17.178.42",
       "latency": 27,
       "success": true
     },
     {
       "ip": "104.17.114.21",
+      "latency": 28,
+      "success": true
+    },
+    {
+      "ip": "104.17.160.232",
       "latency": 28,
       "success": true
     },
@@ -161,8 +161,8 @@
       "success": true
     },
     {
-      "ip": "104.17.178.42",
-      "latency": 31,
+      "ip": "172.67.128.1",
+      "latency": 30,
       "success": true
     }
   ]
